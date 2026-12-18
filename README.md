@@ -8,6 +8,7 @@ Public organization profile (`profile/README.md`) and original visual identity a
 
 - **Play Online:** [**https://innovation-w8lw.onrender.com/**](https://innovation-w8lw.onrender.com/)
 - **Organization Profile:** [`profile/README.md`](profile/README.md)
+- **Contributing Guide:** [`CONTRIBUTING.md`](CONTRIBUTING.md) _(default organization-wide guide across all `innovation-gift` repositories)_
 
 ## Visual Assets
 
