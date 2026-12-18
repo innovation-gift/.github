@@ -26,6 +26,9 @@
   </a>
 </p>
 
+> [!NOTE]
+> **Unofficial hobby project:** This organization is a personal, non-commercial hobby project and is **not affiliated in any way with Asmadi Games**, Carl Chudyk, or Board Game Arena.
+
 ---
 
 ## Play Online
@@ -99,4 +102,4 @@ All organization icons, banners, and theme scenes in [`.github/assets/`](https:/
 
 ## Disclaimer
 
-**Unofficial fan project.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This organization and its repositories are an independent, non-commercial fan project with no affiliation with, sponsorship by, or endorsement from Asmadi Games, Carl Chudyk, Board Game Arena, or any other rights holder. Game rules, card names, and related trademarks belong to their respective owners. No proprietary card database or official artwork is distributed in public repositories. If you hold rights to any material and want something removed, open an issue in the relevant repository and it will be taken down.
+**Unofficial hobby project — not affiliated with Asmadi Games.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This organization and its repositories are a personal, independent, non-commercial hobby project and are **not affiliated in any way with, sponsored by, or endorsed by Asmadi Games**, Carl Chudyk, Board Game Arena, or any other rights holder. Game rules, card names, and related trademarks belong to their respective owners. No proprietary card database or official artwork is distributed in public repositories. If you hold rights to any material and want something removed, open an issue in the relevant repository and it will be taken down.
