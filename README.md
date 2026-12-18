@@ -21,4 +21,4 @@ Public organization profile (`profile/README.md`) and original visual identity a
 
 ## Disclaimer
 
-**Unofficial fan project.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This repository contains only original fan-made visual assets and documentation and has no affiliation with, sponsorship by, or endorsement from Asmadi Games, Carl Chudyk, Board Game Arena, or any other rights holder. If you hold rights to any material and want something removed, [open an issue](../../issues) and it will be taken down.
+**Unofficial hobby project — not affiliated with Asmadi Games.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This repository is a personal, non-commercial hobby project containing only original fan-made visual assets and documentation, and is **not affiliated in any way with, sponsored by, or endorsed by Asmadi Games**, Carl Chudyk, Board Game Arena, or any other rights holder. If you hold rights to any material and want something removed, [open an issue](../../issues) and it will be taken down.
