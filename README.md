@@ -13,7 +13,7 @@ Public organization profile (`profile/README.md`) and original visual identity a
 
 | Asset | Path | Usage |
 | :--- | :--- | :--- |
-| Organization Icon (`1024×1024` PNG) | [`assets/org-icon.png`](assets/org-icon.png) | GitHub organization avatar upload & high-res emblem |
+| Organization Icon (`512×512` PNG, `< 1 MB`) | [`assets/org-icon.png`](assets/org-icon.png) | GitHub organization avatar upload & high-res emblem |
 | Organization Icon (`512×512` WebP) | [`assets/org-icon.webp`](assets/org-icon.webp) | Lightweight README & web embedding |
 | Organization Hero Banner | [`assets/org-banner.webp`](assets/org-banner.webp) | Hero banner for `profile/README.md` |
 | Per-Repository Banners (6) | [`assets/banner-*.webp`](assets/) | Matching studio header banners for all 6 repositories |
