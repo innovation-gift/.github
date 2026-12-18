@@ -90,6 +90,17 @@ flowchart LR
 
 ---
 
+## Contributing
+
+Contributions are welcome! Read the organization-wide [**Contributing Guide**](../CONTRIBUTING.md) for step-by-step instructions on:
+
+1. [**Adding a plugin**](../CONTRIBUTING.md#1-how-to-add-a-plugin) (`PluginModule` / `PluginPack`, determinism rules, `codeHash` syncing)
+2. [**Fixing a bug in the engine**](../CONTRIBUTING.md#2-how-to-fix-a-bug-in-the-engine) (`@innovation/engine`, `@innovation/card-sdk`, `@innovation/server`)
+3. [**Adding a new client**](../CONTRIBUTING.md#3-how-to-add-a-new-client) (authoritative HTTP + SSE + OpenAPI 3.1 API)
+4. [**Adding or training a bot**](../CONTRIBUTING.md#4-how-to-add-a-bot-or-train-a-bot) (heuristic `Policy` / `BotChooser` and `innobot` PPO/ONNX training)
+
+---
+
 ## Visual Identity
 
 <p align="center">
