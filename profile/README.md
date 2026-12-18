@@ -13,7 +13,10 @@
 
 <p align="center">
   <a href="https://innovation-w8lw.onrender.com/">
-    <img src="https://img.shields.io/badge/▶_Play_Online-innovation--w8lw.onrender.com-e7c873?style=for-the-badge&labelColor=131728" alt="Play Online" />
+    <img src="https://img.shields.io/badge/▶_Play_Online-innovation--w8lw.onrender.com-e7c873?style=for-the-badge&labelColor=131728" alt="Play Online (Render)" />
+  </a>
+  <a href="https://preview-hntt--innovation-web-amplify.amplify.app/">
+    <img src="https://img.shields.io/badge/▶_Alt_Host-AWS_Amplify-ff9900?style=for-the-badge&labelColor=131728" alt="Play Online (AWS Amplify)" />
   </a>
   <a href="https://github.com/innovation-gift/innovation-client">
     <img src="https://img.shields.io/badge/2–4_Players-Solo_%26_Friends-4474a8?style=for-the-badge&labelColor=131728" alt="2-4 Players" />
@@ -36,7 +39,10 @@
 Launch a 2–4 player match directly in your browser against neural and heuristic bots, or share single-use invite links to play with friends across **Base** and all five expansions (**Unseen**, **Echoes**, **Cities**, **Artifacts**, and **Figures**):
 
 > **Play now:** [**https://innovation-w8lw.onrender.com/**](https://innovation-w8lw.onrender.com/)  
-> *(Hosted on Render Free — the first cold request after idle may take ~30 seconds to wake.)*
+> *(Primary host on Render Free — includes neural ONNX bots; first cold request after idle may take ~30 seconds to wake.)*
+>
+> **Alternative host (AWS Amplify):** [**https://preview-hntt--innovation-web-amplify.amplify.app/**](https://preview-hntt--innovation-web-amplify.amplify.app/)  
+> *(Hosted on AWS Amplify Gen 3 + managed PostgreSQL — heuristic bots, fast wake.)*
 
 ---
 
