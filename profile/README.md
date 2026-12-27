@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://innovation-web-amplify.amplify.app/">
-    <img src="../assets/org-banner.webp" alt="Innovation — Unofficial Open-Source Fan Ecosystem" width="100%" />
+    <img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/org-banner.webp" alt="Innovation — Unofficial Open-Source Fan Ecosystem" width="100%" />
   </a>
 </p>
 
@@ -50,20 +50,20 @@ Launch a 2–4 player match directly in your browser against neural and heuristi
 
 <p align="center">
   <a href="https://innovation-web-amplify.amplify.app/">
-    <img src="../assets/screenshots/table-desktop.webp" alt="Live 3-player desktop match with Base and all five expansions, separate extension decks, face-down backs, and clickable game log" width="100%" />
+    <img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/table-desktop.webp" alt="Live 3-player desktop match with Base and all five expansions, separate extension decks, face-down backs, and clickable game log" width="100%" />
   </a>
 </p>
 
 | Classic _Wonder_ Menu | Seasonal Christmas Theme |
 | :---: | :---: |
-| ![Classic Wonder menu with layered pagoda diorama and animated characters](../assets/screenshots/menu-classic.webp) | ![Christmas theme menu with snowy alpine village and glowing tree](../assets/screenshots/menu-christmas.webp) |
+| ![Classic Wonder menu with layered pagoda diorama and animated characters](https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/menu-classic.webp) | ![Christmas theme menu with snowy alpine village and glowing tree](https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/menu-christmas.webp) |
 
 | New Game Setup (Players & All 5 Expansions) | Clickable Game Log Card Details |
 | :---: | :---: |
-| ![New Game modal configuring 3 players and all five expansions](../assets/screenshots/new-game.webp) | ![Read-only Card Details modal opened from the live game log](../assets/screenshots/table-card-inspect.webp) |
+| ![New Game modal configuring 3 players and all five expansions](https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/new-game.webp) | ![Read-only Card Details modal opened from the live game log](https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/table-card-inspect.webp) |
 
 <p align="center">
-  <img src="../assets/screenshots/table-mobile.webp" alt="Responsive 390px mobile match table" width="300" />
+  <img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/screenshots/table-mobile.webp" alt="Responsive 390px mobile match table" width="300" />
 </p>
 
 ---
@@ -72,12 +72,12 @@ Launch a 2–4 player match directly in your browser against neural and heuristi
 
 | Preview | Project | Role & Stack |
 | :---: | :--- | :--- |
-| <a href="https://github.com/innovation-gift/innovation-client"><img src="../assets/banner-innovation-client.webp" alt="Innovation Client banner" width="220" /></a> | [**`innovation-client`**](https://github.com/innovation-gift/innovation-client)<br /><sub>React · TypeScript · Bun · SSE · Web Audio</sub> | **Browser tabletop client.** 2–4 player solo & friend tables, all 5 expansions, layered animated themes, clickable game log, Card Library, and responsive mobile layout. |
-| <a href="https://github.com/innovation-gift/innovation"><img src="../assets/banner-innovation.webp" alt="Innovation Engine banner" width="220" /></a> | [**`innovation`**](https://github.com/innovation-gift/innovation)<br /><sub>TypeScript · Bun · Hono · SQLite</sub> | **Core engine, SDK & server.** Game-agnostic deterministic kernel (`@innovation/engine`), card-authoring SDK (`@innovation/card-sdk`), and authoritative HTTP + SSE + SQLite server (`@innovation/server`). |
-| <a href="https://github.com/innovation-gift/innobot"><img src="../assets/banner-innobot.webp" alt="Innobot banner" width="220" /></a> | [**`innobot`**](https://github.com/innovation-gift/innobot)<br /><sub>TypeScript · Python · PyTorch · ONNX</sub> | **Neural RL bot & self-play harness.** Single TypeScript state encoder and PPO league pipeline producing fast CPU ONNX policies (`0.539 ms/decision`) for Base and Ultimate. |
-| <a href="https://github.com/innovation-gift/innovation-plugins"><img src="../assets/banner-innovation-plugins.webp" alt="Innovation Plugins banner" width="220" /></a> | [**`innovation-plugins`**](https://github.com/innovation-gift/innovation-plugins)<br /><sub>TypeScript · Bun · `@innovation/card-sdk`</sub> | **Modular 6-set expansion pack.** Ruleset plugins for `base`, `unseen`, `echoes`, `cities`, `artifacts`, and `figures` plus the official conflict-resolution preset. |
-| <a href="https://github.com/innovation-gift/innovation-online"><img src="../assets/banner-innovation-online.webp" alt="Innovation Online banner" width="220" /></a> | [**`innovation-online`**](https://github.com/innovation-gift/innovation-online)<br /><sub>Docker · Render · Neon PostgreSQL</sub> | **Cloud hosting & persistence.** Container build and deployment stack powering [Play Online](https://innovation-w8lw.onrender.com/), with PostgreSQL SQLite snapshots and anonymous completed-game replay logging. |
-| <a href="https://github.com/innovation-gift/innovation-player"><img src="../assets/banner-innovation-player.webp" alt="Innovation Player banner" width="220" /></a> | [**`innovation-player`**](https://github.com/innovation-gift/innovation-player)<br /><sub>Python · `uv` · HTTP API</sub> | **CLI client & bot simulator.** Terminal play, step-by-step replay inspection, and multi-bot party simulations against the headless engine HTTP API. |
+| <a href="https://github.com/innovation-gift/innovation-client"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innovation-client.webp" alt="Innovation Client banner" width="220" /></a> | [**`innovation-client`**](https://github.com/innovation-gift/innovation-client)<br /><sub>React · TypeScript · Bun · SSE · Web Audio</sub> | **Browser tabletop client.** 2–4 player solo & friend tables, all 5 expansions, layered animated themes, clickable game log, Card Library, and responsive mobile layout. |
+| <a href="https://github.com/innovation-gift/innovation"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innovation.webp" alt="Innovation Engine banner" width="220" /></a> | [**`innovation`**](https://github.com/innovation-gift/innovation)<br /><sub>TypeScript · Bun · Hono · SQLite</sub> | **Core engine, SDK & server.** Game-agnostic deterministic kernel (`@innovation/engine`), card-authoring SDK (`@innovation/card-sdk`), and authoritative HTTP + SSE + SQLite server (`@innovation/server`). |
+| <a href="https://github.com/innovation-gift/innobot"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innobot.webp" alt="Innobot banner" width="220" /></a> | [**`innobot`**](https://github.com/innovation-gift/innobot)<br /><sub>TypeScript · Python · PyTorch · ONNX</sub> | **Neural RL bot & self-play harness.** Single TypeScript state encoder and PPO league pipeline producing fast CPU ONNX policies (`0.539 ms/decision`) for Base and Ultimate. |
+| <a href="https://github.com/innovation-gift/innovation-plugins"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innovation-plugins.webp" alt="Innovation Plugins banner" width="220" /></a> | [**`innovation-plugins`**](https://github.com/innovation-gift/innovation-plugins)<br /><sub>TypeScript · Bun · `@innovation/card-sdk`</sub> | **Modular 6-set expansion pack.** Ruleset plugins for `base`, `unseen`, `echoes`, `cities`, `artifacts`, and `figures` plus the official conflict-resolution preset. |
+| <a href="https://github.com/innovation-gift/innovation-online"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innovation-online.webp" alt="Innovation Online banner" width="220" /></a> | [**`innovation-online`**](https://github.com/innovation-gift/innovation-online)<br /><sub>Docker · Render · Neon PostgreSQL</sub> | **Cloud hosting & persistence.** Container build and deployment stack powering [Play Online](https://innovation-w8lw.onrender.com/), with PostgreSQL SQLite snapshots and anonymous completed-game replay logging. |
+| <a href="https://github.com/innovation-gift/innovation-player"><img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/banner-innovation-player.webp" alt="Innovation Player banner" width="220" /></a> | [**`innovation-player`**](https://github.com/innovation-gift/innovation-player)<br /><sub>Python · `uv` · HTTP API</sub> | **CLI client & bot simulator.** Terminal play, step-by-step replay inspection, and multi-bot party simulations against the headless engine HTTP API. |
 
 ---
 
@@ -110,7 +110,7 @@ Contributions are welcome! Read the organization-wide [**Contributing Guide**](.
 ## Visual Identity
 
 <p align="center">
-  <img src="../assets/org-icon.webp" alt="Innovation Gift organization emblem — golden celestial astrolabe over five splayed suit cards" width="140" />
+  <img src="https://raw.githubusercontent.com/innovation-gift/.github/main/assets/org-icon.webp" alt="Innovation Gift organization emblem — golden celestial astrolabe over five splayed suit cards" width="140" />
 </p>
 
 All organization icons, banners, and theme scenes in [`.github/assets/`](https://github.com/innovation-gift/.github/tree/main/assets) are **100% original fan-made artwork** created to reflect the five card colors and sweep of human ages without using any third-party artwork or trademarks.
